@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.pcap
+*.pcapng
+capture_events.csv
+security_events.csv
+dashboard_backup.py
+.streamlit/secrets.toml
+.vscode/
