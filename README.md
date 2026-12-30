@@ -40,3 +40,43 @@ Sentinel IDS is an educational research prototype, not a production-ready securi
 ### Author
 
 Michael Agbator — Industrial and Production Engineering graduate pursuing postgraduate studies in Cybersecurity.
+
+
+## Installation and Usage
+
+Requires Python 3.13.
+
+Clone the repository:
+
+    git clone https://github.com/Mikeyangeleo/Sentinel-IDS.git
+    cd Sentinel-IDS
+
+Create a virtual environment:
+
+    python3.13 -m venv .venv
+    source .venv/bin/activate
+
+Install dependencies:
+
+    python -m pip install -r requirements.txt
+
+Generate simulated security events:
+
+    python behaviour_detector.py
+
+Launch the dashboard:
+
+    python -m streamlit run dashboard.py --server.address 127.0.0.1
+
+Run automated tests:
+
+    python -m unittest discover -v
+
+Reproduce the research experiment:
+
+    python optimize.py
+
+Real local capture mode requires a separately
+generated, authorized PCAP capture.
+
+
